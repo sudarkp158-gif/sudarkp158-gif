@@ -185,6 +185,20 @@ Highlights open critical/high-severity work and release-date pressure.
 Produces risk scores, evidence, recommended actions, and an executive summary.
 Emits a JSON report that can be piped into other tools.
 
+
+
+## 🤖 6. Jira + ScriptRunner + Confluence Program Reporting Demo
+
+**[scriptrunner-realtime-program-reporting](https://github.com/sudarkp158-gif/ai-tpm-risk-agent)**
+
+This demo showcases a realistic program-management use case: when a Jira issue changes, the reporting layer updates program metrics such as delivery status, overdue tasks, blockers, risks and completion percentage and then show those metrics in a Confluence program dashboard.
+
+**Technologies:** JQL · Scriptrunner Listener · JSON · Metadata
+
+
+
+---
+
 **Working on the below:**
 ## 🔄 AI Agent for Project Analysis and Planning
 ## 🔄 AI workflow to create a live dashboard based on the jira / confluence updates
