@@ -2,7 +2,8 @@
 
 ### Cross-Functional TPM | SAAS | AI / ML / LLM | Cloud | Data | Software Delivery | IT / Cyber Security | ERP / CRM
 
-Seasoned Technical Program Manager (TPM) with experience in leading large-scale, cross-functional engineering and digital transformation initiatives. I specialize in bridging the gap between complex technical architecture, managing dependencies and risks and strategic business execution. With a strong foundational background in software development and system architecture, I excel at driving high-impact technology programs from concept to successful global implementation.
+Seasoned Leader in Technical Program Management (TPM) with experience in leading large-scale, cross-functional engineering and digital transformation initiatives. I specialize in bridging the gap between complex technical architecture, managing dependencies and risks and strategic business execution. With a strong foundational background in software development and system architecture, I excel at driving high-impact technology programs from concept to successful global implementation.
+Experienced in guiding TPMs, product managers and developers from discovery through launch; connecting roadmap strategy, dependency governance, resilient software execution into cohesive delivery.
 
 Below is a collection of my recent repositories focusing on AI-driven workflows, AI agents, modern technical architectures and deployments, system integrations and smart automation tools for real world scenarios.
 
@@ -33,7 +34,7 @@ The project is intentionally designed around a **human-in-the-loop AI TPM workfl
 
 **[Deployment Using CI/CD Pipeline](https://github.com/sudarkp158-gif/Deployment-using-CI-CD-Pipeline)**
 
-# Deployment using CI/CD Pipeline
+### Deployment using CI/CD Pipeline
 
 A hands-on demonstration of a modern CI/CD pipeline for deploying a containerized Python application from source code to a cloud environment.
 
@@ -41,7 +42,7 @@ This project demonstrates practical understanding of software delivery, automati
 
 ---
 
-## Project Objective
+### Project Objective
 
 Build and demonstrate an end-to-end software delivery pipeline where a code change automatically moves through:
 
@@ -73,7 +74,7 @@ Health Check
 
 This Ai Agent showcases AI-powered Technical Program Management that aligns cross-functional organizations around a common North Star Metric and evaluates competing program resolutions using the RICE prioritization framework.
 
-# High Level Architecture
+### High Level Architecture
 
 ```text
                   User Input
@@ -105,7 +106,7 @@ This Ai Agent showcases AI-powered Technical Program Management that aligns cros
 
 **[AI Program Dependency & Risk Prediction Agent](https://github.com/sudarkp158-gif/Ai-program-dependency-risk-agent)**
 
-## Objective
+### Objective
 I started building an AI-powered program dependency and risk assessment workflow
 because dependency management is one of the highest manual-toil areas for a TPM
 managing complex programs. The workflow first calculates objective signals such
@@ -117,7 +118,7 @@ arithmetic or business-rule calculations. The TPM validates the AI output and
 owns the decision. The next stage is predictive risk using historical ETA
 slippage, dependency age and downstream impact to identify emerging risks.
 
-## Design principle
+### Design principle
 **AI predicts/explains; deterministic code calculates.**
 
 Python calculates ETA variance, downstream impact and deterministic risk signals.
@@ -125,13 +126,13 @@ AI interprets those signals and can generate risk explanations, impact analysis,
 recommended actions and escalation recommendations.
 The TPM validates the AI output and owns the decision.
 
-## Run
+### Run
 ```bash
 python app.py
 pytest
 ```
 
-## Architecture
+### Architecture
 
 Step 1 - Deterministic risk
 Step 2 - Emerging-risk scoring
@@ -172,7 +173,7 @@ TPM Action
 
 **[AI-Code-Review-and-Deployment-Report-Agent](https://github.com/sudarkp158-gif/AI-Code-Review-and-Deployment-Report-Agent)**
 
-# AI-Code-Review-and-Deployment-Report-Agent
+### AI-Code-Review-and-Deployment-Report-Agent
 
 AI-Code-Review-and-Deployment-Report-Agent
 A practical MVP for engineering teams and Technical Program Managers. It analyzes a structured snapshot of GitHub issues, pull requests, CI status, and release milestones to produce an explainable engineering-risk report. Current scope: deterministic, rule-based analysis over local JSON data. This is the reliable baseline before adding an LLM, GitHub API integration, or autonomous actions. It does not connect to GitHub or change repositories.
@@ -200,8 +201,8 @@ This demo showcases a realistic program-management use case: when a Jira issue c
 ---
 
 **Working on the below:**
-## 🔄 AI Agent for Project Analysis and Planning
-## 🔄 AI workflow to create a live dashboard based on the jira / confluence updates
-## 🔄 AI agent for Cloud Cost Optimization that identifies the idle/stale Cloud Resources
-## 🔄 AI agent for System Design, BoilerPlate templates and Automation
+### 🔄 AI Agent for Project Analysis and Planning
+### 🔄 AI workflow to create a live dashboard based on the jira / confluence updates
+### 🔄 AI agent for Cloud Cost Optimization that identifies the idle/stale Cloud Resources
+### 🔄 AI agent for System Design, BoilerPlate templates and Automation
 
