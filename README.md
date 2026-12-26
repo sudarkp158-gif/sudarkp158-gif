@@ -189,7 +189,7 @@ Emits a JSON report that can be piped into other tools.
 
 ## 🤖 6. Jira + ScriptRunner + Confluence Program Reporting Demo
 
-**[scriptrunner-realtime-program-reporting](https://github.com/sudarkp158-gif/ai-tpm-risk-agent)**
+**[scriptrunner-realtime-program-reporting](https://github.com/sudarkp158-gif/Automation-of-JIRA-Confluence-reporting)**
 
 This demo showcases a realistic program-management use case: when a Jira issue changes, the reporting layer updates program metrics such as delivery status, overdue tasks, blockers, risks and completion percentage and then show those metrics in a Confluence program dashboard.
 
